@@ -1,3 +1,16 @@
+> [!WARNING]
+> **This package moved to [`elpandape/warden`](https://github.com/elpandape/warden).**
+> Same schema, same behaviour, same API — only the names changed. This repository
+> is archived and will receive no further releases.
+>
+> ```bash
+> composer remove elpandape/bouncer
+> composer require elpandape/warden
+> ```
+>
+> The full rename map is in the new package's
+> [changelog](https://github.com/elpandape/warden/blob/main/CHANGELOG.md).
+
 # Bouncer
 
 > Roles & permissions for Laravel — instance-level grants, explicit forbids, ownership,
